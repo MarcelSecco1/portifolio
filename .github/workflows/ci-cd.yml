@@ -65,22 +65,22 @@ jobs:
         run: npm install --global vercel@latest
 
       - name: Pull Vercel project settings
-        run: vercel pull --yes --environment="$DEPLOY_TARGET" --token="$VERCEL_TOKEN"
+        run: vercel pull --yes --environment="$DEPLOY_TARGET"
 
       - name: Build Vercel deployment
         shell: bash
         run: |
           if [[ "$DEPLOY_TARGET" == "production" ]]; then
-            vercel build --prod --token="$VERCEL_TOKEN"
+            vercel build --prod
           else
-            vercel build --token="$VERCEL_TOKEN"
+            vercel build
           fi
 
       - name: Deploy prebuilt output
         shell: bash
         run: |
           if [[ "$DEPLOY_TARGET" == "production" ]]; then
-            vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+            vercel deploy --prebuilt --prod
           else
-            vercel deploy --prebuilt --token="$VERCEL_TOKEN"
+            vercel deploy --prebuilt
           fi
