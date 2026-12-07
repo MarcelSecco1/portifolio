@@ -1,0 +1,47 @@
+# Dependencies
+/node_modules/
+
+# Next.js output and TypeScript cache
+/.next/
+/out/
+*.tsbuildinfo
+
+# Vercel local project settings
+/.vercel/
+
+# Local environment files; keep examples versioned
+.env*
+!.env.example
+!.env.*.example
+
+# Local package-manager credentials
+.npmrc
+
+# Credentials and private keys
+/.codex/
+/.aws/
+/.ssh/
+/.gcloud/
+/.kube/
+/secrets/
+credentials*.json
+client_secret*.json
+service-account*.json
+token.json
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.p8
+*.keystore
+
+# Local browser artifacts and generated reports
+/.playwright-mcp/
+/coverage/
+*.log
+
+# Operating system files
+.DS_Store

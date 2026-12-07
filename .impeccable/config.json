@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "app/globals.css"
+        ],
+        "createdAt": "2026-12-07T22:23:49.676Z",
+        "reason": "User requested an animated binary-number stream in the hero; this loop is the requested visual."
+      }
+    ]
+  }
+}
