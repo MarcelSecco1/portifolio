@@ -53,47 +53,47 @@ const otherProjects = [
     description:
       "Plataforma colaborativa de cursos gratuitos criada em um projeto de extensão do IFSP.",
     technologies: "Laravel · Livewire · Filament",
-    href: "https://academyteam.com.br/",
-    linkLabel: "Acessar plataforma",
+    href: "https://github.com/academyteamoficial/academyteam",
+    linkLabel: "Ver no GitHub",
   },
   {
     title: "URL Shortener",
     description:
       "Encurtador de URLs com estatísticas de cliques e armazenamento em Redis.",
     technologies: "Laravel · Redis · Docker",
-    href: "https://url.marcelsecco.systems",
-    linkLabel: "Abrir projeto",
+    href: "https://github.com/MarcelSecco1/url-shortener-laravel",
+    linkLabel: "Ver no GitHub",
   },
   {
     title: "Mezun",
     description:
       "Aplicação que organiza dados de currículo e gera um PDF a partir do modelo escolhido.",
     technologies: "Laravel · MySQL · Redis",
-    href: "https://mezun.live",
-    linkLabel: "Abrir projeto",
+    href: "https://github.com/MarcelSecco1/Mezun-PHP",
+    linkLabel: "Ver no GitHub",
   },
   {
     title: "E-commerce em Laravel",
     description:
       "Loja com painel administrativo, cupons configuráveis e integração de pagamento em ambiente sandbox.",
     technologies: "Laravel · Livewire · Filament",
-    href: "https://ecommerce.marcelsecco.systems",
-    linkLabel: "Abrir projeto",
+    href: "https://github.com/MarcelSecco1/e-commerce-in-laravel",
+    linkLabel: "Ver no GitHub",
   },
   {
     title: "CRUD com Inertia e React",
     description:
       "Projeto de CRUD com Laravel no backend e componentes React integrados por Inertia.",
     technologies: "Laravel · Inertia · React",
-    href: profileUrl,
-    linkLabel: "Ver perfil no LinkedIn",
+    href: "https://github.com/MarcelSecco1/crud-inertia-react",
+    linkLabel: "Ver no GitHub",
   },
   {
     title: "Carrinho em Livewire",
     description:
       "Carrinho de produtos feito com Laravel e Livewire, com os dados persistidos em banco.",
     technologies: "Laravel · Livewire",
-    href: "https://github.com/MarcelSecco1/Carrinho-em-Livewire",
+    href: "https://github.com/MarcelSecco1/cart-in-livewire",
     linkLabel: "Ver no GitHub",
   },
 ];
