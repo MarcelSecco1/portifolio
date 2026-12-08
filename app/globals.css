@@ -469,11 +469,20 @@ figure {
 .project-card-top {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 16px;
 }
 
 .project-category {
   color: var(--muted);
+}
+
+.project-complexity {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .project-card-copy {

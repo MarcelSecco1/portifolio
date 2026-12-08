@@ -25,14 +25,16 @@ const featuredProjects = [
     category: "Decisão de rede",
     title: "Decision Service",
     description:
-      "Serviço Go que acompanha a réplica local pelo binlog, mantém políticas em memória e responde ao motor DNS por socket.",
+      "Executado ao lado do PowerDNS Recursor, mantém em memória policies, listas, Custom DNS e contexto de sites e dispositivos, atualizados pelo binlog ROW da réplica. Snapshots permitem retomar o estado após reinícios. O desafio de alta complexidade é aplicar mudanças na ordem correta, preservar a precedência das regras e isolar dados por cliente sem colocar o MySQL no caminho da decisão DNS.",
+    complexity: "Complexidade alta",
     technologies: "Go · MySQL · DNS",
   },
   {
     category: "Processamento de eventos",
     title: "Log Worker",
     description:
-      "Processa lotes de logs do RabbitMQ e armazena os eventos no ClickHouse.",
+      "Consome logs do RabbitMQ, faz parsing e classificação com workers Go e grava lotes no ClickHouse, separado do caminho de consultas DNS. A alta complexidade está em equilibrar paralelismo, buffers e limite de inserts: há backpressure, retries curtos sob pressão de memória e drenagem de lotes no encerramento. Workers, tamanho dos lotes e concorrência são configuráveis.",
+    complexity: "Complexidade alta",
     technologies: "Go · RabbitMQ · ClickHouse",
   },
 ];
@@ -191,6 +193,9 @@ export default function HomePage() {
               <article className="project-card" key={project.title} data-reveal>
                 <div className="project-card-top">
                   <span className="project-category">{project.category}</span>
+                  {"complexity" in project && (
+                    <span className="project-complexity">{project.complexity}</span>
+                  )}
                 </div>
                 <div className="project-card-copy">
                   <h3>{project.title}</h3>
